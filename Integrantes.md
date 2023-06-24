@@ -10,5 +10,5 @@
 
 * Karen Maldonado / maldonadokaren364@gmail.com / https://github.com/KarenMaldonadoM
 
-* Natalia Finetti /                            / https://github.com/natfi220148
+* Natalia Finetti / nataliafinettitpn@gmail.com / https://github.com/natfi220148
 
